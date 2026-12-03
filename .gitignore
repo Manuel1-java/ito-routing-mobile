@@ -13,3 +13,4 @@ android/build/
 android/app/build/
 android/captures/
 .DS_Store
+!/Rutas-ITO-v1.0.apk
